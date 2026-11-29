@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at": "2026-11-28T01:09:27.790200+00:00",
+  "built_at": "2026-11-29T01:01:09.893313+00:00",
   "origin": "Official Volcengine PDF, Kling/MiniMax Markdown and Tencent Cloud documentation",
   "files": {
     "chapters/kling/document-api-api-assets-account-usage-e78fd09f14.md": "0050fdcc95f7ea8e92e913fa7fc187f963c5dac63d3a2fa635d452ad14d85bc9",
@@ -647,8 +647,8 @@
     "chapters/volcengine/ark-guide/3.2.2 视频理解 - 第2部分.md": "d31cb1a2092816b43206feccd4c44ce7d15a141c6bc13e10b330062476d834dd",
     "chapters/volcengine/ark-guide/3.2.3 文档理解.md": "47f804f48c64b8e06e6c208e4c2b489ef1fee18f1aa0abefd5cca61370afe4a1",
     "chapters/volcengine/ark-guide/3.2.4 音频理解 - 第1部分.md": "de1d975cdb491362082a97a797a38ae27f7ab7c048ab6e8c08bbe124b9df3d13",
-    "chapters/volcengine/ark-guide/3.3.1 Doubao Seedance 2.5 系列教程 - 第1部分.md": "278719e1ba3294c18e71c481779763953d8290ca7089af890871d1e48b59d4d3",
-    "chapters/volcengine/ark-guide/3.3.1 Doubao Seedance 2.5 系列教程 - 第2部分.md": "0868bc2e73f047f14ba43aa70ffe12f73c993cd66f21adc1f6794cc0081bf1e2",
+    "chapters/volcengine/ark-guide/3.3.1 Doubao Seedance 2.5 系列教程 - 第1部分.md": "4966513da0db5c0d69538ecc40c2a03ee1c412adb1f0bcf8114fe1b34ef9c766",
+    "chapters/volcengine/ark-guide/3.3.1 Doubao Seedance 2.5 系列教程 - 第2部分.md": "49965ea5d368e5578274f96c66c99e3ba3e0407e7139984476ff73b3d6b3efc0",
     "chapters/volcengine/ark-guide/3.3.1 Doubao Seedance 2.5 系列教程 - 第3部分·使用限制.md": "bc914abad6d6bab2a9ff1e11c54470e7d0f91ba35a0cc354f4132079242e8e6a",
     "chapters/volcengine/ark-guide/3.3.2 Doubao Seedance 2.5 系列提示词指南.md": "90e31770703d194e29293d6f344fd50e5a15e291cd7358f6524b9fa3d7d90f8b",
     "chapters/volcengine/ark-guide/3.3.3 Doubao Seedance 2.0 系列教程 - 第1部分.md": "2edc3119efc02624e4216947698ef0ce5f54dd64c70dc46a96e1df41fbe3bae1",
@@ -1782,7 +1782,7 @@
     "chapters/volcengine/tos/12.9 AWS S3 协议兼容性说明.md": "3345e6b885d8e982e7de69845f8549b4b11d7f617a9f16a87acfbc6a069c4044",
     "chapters/volcengine/tos/13.1 存储产品和服务条款.md": "c94a8e61b5796670224edda9ee0eaf4ec21622b527725186479e0c7ced836de8",
     "chapters/volcengine/tos/13.2 对象存储服务等级协议（SLA）.md": "730bed7e1ce7994e8e83efcf926f4d7492622a151a3c4c6c55e4296aa88728c3",
-    "chapters/volcengine/tos/13.3 TOS SDK 隐私政策.md": "fe9f2c42eae9629e3f411bd8492ce19aa882e890ecf82135f9a073f504bb249a",
+    "chapters/volcengine/tos/13.3 TOS SDK 隐私政策.md": "b878fcbaa702c010c98ecfab509b58d1b8d301d993815c83aae0dc5548d59566",
     "chapters/volcengine/tos/13.4 TOS SDK 开发者使用合规规范.md": "f850fd54e8e446142356688250498ebc450178bf91ef7204e6a947972bf517bd",
     "chapters/volcengine/tos/2.1 什么是对象存储 TOS.md": "420c417db20257e9ff559960c44eb74957785ec2f8e824bff52e7edd0c1f608e",
     "chapters/volcengine/tos/2.2 产品功能.md": "86f1345f5f015fb919139ef21961797121268ecf8f254be4e9322a21c8a44784",
@@ -2353,8 +2353,8 @@
     "chapters/volcengine/tos/8.5.19.2.6 DeleteObjectSetLifecycleByTag.md": "45d90f2b705dce97b79700c5a15b9608795b180a90d156010e386c0aee387e8d",
     "chapters/volcengine/tos/8.5.19.3.1 GetObjectSetQuota.md": "f3867de79394b54283242332ff4443439685c63163b4272754d5d2a9c59b9153",
     "chapters/volcengine/tos/8.5.19.3.2 DeleteObjectSetQuotaByTag.md": "75128ad07e088bcfbb39e9228b9169aeb8d59c8a381e4a3d4264850597d628e2",
-    "chapters/volcengine/tos/8.5.19.3.3 GetObjectSetQuotaByTag.md": "18399285999e079452bd512d4466aa21cdb186d9f01a06e37aa8311b0cd1faa9",
-    "chapters/volcengine/tos/8.5.19.3.4 GetObjectSetTagging.md": "ca4dd1a61bb902f569e44c8a897d6536483bf2db69f1015a5655ea39450a5527",
+    "chapters/volcengine/tos/8.5.19.3.3 GetObjectSetTagging.md": "3857f42c0faac779847896c6c5be81768e3f876f966458654efa923abe7e91b6",
+    "chapters/volcengine/tos/8.5.19.3.4 GetObjectSetQuotaByTag.md": "b8f71465755f12436fe7fad23eeff1871c6f51dc2d38dc9efbd742e38d5afa60",
     "chapters/volcengine/tos/8.5.19.3.5 PutObjectSetTagging.md": "7c7dee1b4c5ebe4c5897d09468134871522664660ed1a1050be48b98546078a7",
     "chapters/volcengine/tos/8.5.19.3.6 PutObjectSetQuotaByTag.md": "9a31b329bc6ab6931fe239e220eaa50ba71c8d875106f7cb6c7540f1f5c8d747",
     "chapters/volcengine/tos/8.5.19.3.7 PutObjectSetQuota.md": "78ef91b509fdfaddaae5a9ebce09094620ea7363c9f7e4e187ca93d0652b65ed",
@@ -2671,8 +2671,8 @@
     "chapters/volcengine/tos/9.2.6.2.9 管理事件通知（Java SDK）.md": "aef7791bfa08ed7d302a9f6f845dd42a866637da988b76578cd7d94855f7741f",
     "chapters/volcengine/tos/9.2.6.3.1 查询 ObjectSet 访问域名（Java SDK）.md": "efec158418e884a19fe17a16e1f9125a09571592113a716c1ba970de6cb22929",
     "chapters/volcengine/tos/9.2.6.3.2 查询 ObjectSet 存储用量（Java SDK）.md": "d24cdfa5eb8bb4dc6ad3ef69ebc09bcf144aa5619610699f8440ce4a695a275d",
-    "chapters/volcengine/tos/9.2.6.3.3 查询 Bucket ObjectSet 配置（Java SDK）.md": "f5e09c05e7f594125eab03fd506745e3242c9a035b53c7f1a968dc8b4ff89b0f",
-    "chapters/volcengine/tos/9.2.6.3.4 设置 Bucket ObjectSet 配置（Java SDK）.md": "073827c871f88a0ce4d0f6f24e777e2dedc650f7c0bb7a4bdfa82b2111cf8b74",
+    "chapters/volcengine/tos/9.2.6.3.3 设置 Bucket ObjectSet 配置（Java SDK）.md": "0a175ec830fa612b1735b9c5bba04826ac230bbffc357100a7739d206e0a45aa",
+    "chapters/volcengine/tos/9.2.6.3.4 查询 Bucket ObjectSet 配置（Java SDK）.md": "38d7f53ba7c8e750a0002949207bcc2f6e85fc4367269950e08805b3fcdec062",
     "chapters/volcengine/tos/9.2.6.3.5 基础操作.md": "79b15eb08ef6c31c69af99c71c68475695240929942c00e8dd16a1ad572b3f8c",
     "chapters/volcengine/tos/9.2.6.3.6 标签与存储容量配额.md": "0ef22eaac63b12829430822f0d9c6efbd9382e069bbf718ac11daa6f2e96e49c",
     "chapters/volcengine/tos/9.2.7.1.1 客户端限速（Java SDK）.md": "ea73fb117b0a849b3fa8f5b20103f271633425c1290c5d186447c066bf57b89d",
@@ -3062,27 +3062,27 @@
     "chapters/volcengine/tos/9.9.8.4 删除场景（.NET SDK）.md": "00a53789b490a6fbb0bc55bb3e5dbe7ec93f5154f89153ef76d02558d5ddb4ad",
     "chapters/volcengine/tos/9.9.8.5 移动及重命名场景（.NET SDK）.md": "c41f41dcc271a88a5e13d37dcb8bd89390fce833c8ce4a11d3c1dd09989aea07",
     "chapters/volcengine/tos/9.9.9 异常处理（.NET SDK）.md": "7ed2fb43d1b0d0058fe042289b716e78b2441aeb548cacef14a406bead88fdaf",
-    "INDEX-ark-guide.md": "4defc79b953ce0ef65ddbfc232b46b1c0ff64d676d78ebc25abd927770b5c329",
+    "INDEX-ark-guide.md": "b8eece0fdffd34ac59ca9ba3383a7dde1b8657ca1b7dd079ed35152a50c8feb4",
     "INDEX-ark.md": "44b363e8ae44764830795411818ab2f5de70f5bf45f30b52bba152f0b5c006cc",
     "INDEX-kling.md": "01b473827afb9555994407dc74bc66334e6ba2ef25d919706bdcbd62deddcbd4",
     "INDEX-mediakit-guide.md": "415c7cc6615cd54373b527b7b36a693175c36f69e3f1f4bce314ed2f5f8d1bec",
     "INDEX-mediakit.md": "f7f75d43055dd48964cd9eeb34105c7c8713d6970d34e2e6e07e28ea010383bd",
     "INDEX-minimax.md": "5946fe078f9db611807f1ef3ef6e52e109d27d230a62b34468fbb55db04deaf4",
     "INDEX-tencent.md": "0b7f06be55c1d63a03ea8858496fba5ac34ce5175ffdf300a7d13fd0f5fe820e",
-    "INDEX-tos.md": "b12f9f4c2ccbf429d541b7732c0230cc3bb83753825f1860e08c378636288412",
+    "INDEX-tos.md": "fe747b661abda5ccd0cf075fa019d6fc2ed20efa927de43c5fb51f6992deac10",
     "INDEX-volcengine.md": "3ffe326ec9725a54f66398b121d500fffcddec4c77267d7e0784eb3e5edc1989",
     "INDEX.md": "011c84eb48abc412c48f6363b0deb748451de09b8c0debfc607484b0ab274420"
   },
   "layout_version": 2,
-  "source_fingerprint": "ce7ea8a9ee5c40d6b77380709ee23807203d7b18094ff8f43e0711dbb0b8cf65",
+  "source_fingerprint": "efbe65a1d9ef5acbfe243ef7f28fb1d1b3a6c907b32d88095fc3e1d5a86fa54d",
   "sources": {
     "volcengine": {
       "format": "official-pdf",
       "zones": 5,
       "pdf_versions": {
-        "tos": "对象存储_文档指南_1795771062.pdf",
-        "ark": "火山方舟_API参考_1795773678.pdf",
-        "ark-guide": "火山方舟_文档指南_1795776153.pdf",
+        "tos": "对象存储_文档指南_1795853106.pdf",
+        "ark": "火山方舟_API参考_1795842587.pdf",
+        "ark-guide": "火山方舟_文档指南_1795858505.pdf",
         "mediakit": "AI MediaKit_API 参考_1795522866.pdf",
         "mediakit-guide": "AI MediaKit_文档指南_1795523809.pdf"
       }
@@ -3092,7 +3092,7 @@
       "label": "可灵 API（中国区）",
       "region": "中国区；国际区调用前核对 kling.ai 的文档",
       "index_url": "https://klingai.com/document-api/llms.txt",
-      "checked_at": "2026-11-28T01:05:36.277235+00:00",
+      "checked_at": "2026-11-29T00:57:17.186320+00:00",
       "pages": 68
     },
     "minimax": {
@@ -3100,7 +3100,7 @@
       "label": "MiniMax API（中文）",
       "region": "中文文档；以各页面标注的国内/国际域名为准",
       "index_url": "https://platform.minimax.cn/docs/llms.txt",
-      "checked_at": "2026-11-28T01:05:45.464809+00:00",
+      "checked_at": "2026-11-29T00:57:27.988060+00:00",
       "pages": 75
     },
     "tencent": {
@@ -3108,7 +3108,7 @@
       "label": "腾讯云 TokenHub（中国站文档）",
       "region": "中国站中文文档；接入地域与接口域名以各页面说明为准",
       "index_url": "https://cloud.tencent.com/document/product/1823",
-      "checked_at": "2026-11-28T01:09:09.698910+00:00",
+      "checked_at": "2026-11-29T01:00:50.374234+00:00",
       "format": "official-document-api-to-markdown",
       "pages": 232
     }

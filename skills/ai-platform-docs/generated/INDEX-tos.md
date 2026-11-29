@@ -631,8 +631,8 @@
 | 8.5.19.2.6 | DeleteObjectSetLifecycleByTag | 2550-2551 | 108101-108135 | 29 | `chapters/volcengine/tos/8.5.19.2.6 DeleteObjectSetLifecycleByTag.md` |
 | 8.5.19.3.1 | GetObjectSetQuota | 2552-2555 | 108137-108278 | 130 | `chapters/volcengine/tos/8.5.19.3.1 GetObjectSetQuota.md` |
 | 8.5.19.3.2 | DeleteObjectSetQuotaByTag | 2556-2557 | 108279-108310 | 28 | `chapters/volcengine/tos/8.5.19.3.2 DeleteObjectSetQuotaByTag.md` |
-| 8.5.19.3.3 | GetObjectSetQuotaByTag | 2558-2560 | 108311-108409 | 91 | `chapters/volcengine/tos/8.5.19.3.3 GetObjectSetQuotaByTag.md` |
-| 8.5.19.3.4 | GetObjectSetTagging | 2561-2563 | 108410-108504 | 87 | `chapters/volcengine/tos/8.5.19.3.4 GetObjectSetTagging.md` |
+| 8.5.19.3.3 | GetObjectSetTagging | 2558-2560 | 108311-108405 | 87 | `chapters/volcengine/tos/8.5.19.3.3 GetObjectSetTagging.md` |
+| 8.5.19.3.4 | GetObjectSetQuotaByTag | 2561-2563 | 108406-108504 | 91 | `chapters/volcengine/tos/8.5.19.3.4 GetObjectSetQuotaByTag.md` |
 | 8.5.19.3.5 | PutObjectSetTagging | 2564-2567 | 108505-108659 | 140 | `chapters/volcengine/tos/8.5.19.3.5 PutObjectSetTagging.md` |
 | 8.5.19.3.6 | PutObjectSetQuotaByTag | 2568-2571 | 108660-108798 | 127 | `chapters/volcengine/tos/8.5.19.3.6 PutObjectSetQuotaByTag.md` |
 | 8.5.19.3.7 | PutObjectSetQuota | 2572-2575 | 108799-108962 | 149 | `chapters/volcengine/tos/8.5.19.3.7 PutObjectSetQuota.md` |
@@ -716,8 +716,8 @@
 | 9.2.6.2.12 | 管理桶重命名对象功能（Java SDK） | 3071-3074 | 129059-129222 | 144 | `chapters/volcengine/tos/9.2.6.2.12 管理桶重命名对象功能（Java SDK）.md` |
 | 9.2.6.3.1 | 查询 ObjectSet 访问域名（Java SDK） | 3075-3076 | 129224-129290 | 59 | `chapters/volcengine/tos/9.2.6.3.1 查询 ObjectSet 访问域名（Java SDK）.md` |
 | 9.2.6.3.2 | 查询 ObjectSet 存储用量（Java SDK） | 3077-3078 | 129291-129355 | 56 | `chapters/volcengine/tos/9.2.6.3.2 查询 ObjectSet 存储用量（Java SDK）.md` |
-| 9.2.6.3.3 | 查询 Bucket ObjectSet 配置（Java SDK） | 3079-3080 | 129356-129416 | 50 | `chapters/volcengine/tos/9.2.6.3.3 查询 Bucket ObjectSet 配置（Java SDK）.md` |
-| 9.2.6.3.4 | 设置 Bucket ObjectSet 配置（Java SDK） | 3081-3082 | 129417-129490 | 62 | `chapters/volcengine/tos/9.2.6.3.4 设置 Bucket ObjectSet 配置（Java SDK）.md` |
+| 9.2.6.3.3 | 设置 Bucket ObjectSet 配置（Java SDK） | 3079-3080 | 129356-129429 | 62 | `chapters/volcengine/tos/9.2.6.3.3 设置 Bucket ObjectSet 配置（Java SDK）.md` |
+| 9.2.6.3.4 | 查询 Bucket ObjectSet 配置（Java SDK） | 3081-3082 | 129430-129490 | 50 | `chapters/volcengine/tos/9.2.6.3.4 查询 Bucket ObjectSet 配置（Java SDK）.md` |
 | 9.2.6.3.5 | 基础操作 | 3083-3090 | 129491-129747 | 222 | `chapters/volcengine/tos/9.2.6.3.5 基础操作.md` |
 | 9.2.6.3.6 | 标签与存储容量配额 | 3091-3104 | 129748-130177 | 372 | `chapters/volcengine/tos/9.2.6.3.6 标签与存储容量配额.md` |
 | 9.2.7.1.1 | 客户端限速（Java SDK） | 3105-3107 | 130180-130293 | 97 | `chapters/volcengine/tos/9.2.7.1.1 客户端限速（Java SDK）.md` |
