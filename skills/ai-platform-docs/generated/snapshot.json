@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at": "2026-11-29T01:01:09.893313+00:00",
+  "built_at": "2026-11-30T01:06:55.024170+00:00",
   "origin": "Official Volcengine PDF, Kling/MiniMax Markdown and Tencent Cloud documentation",
   "files": {
     "chapters/kling/document-api-api-assets-account-usage-e78fd09f14.md": "0050fdcc95f7ea8e92e913fa7fc187f963c5dac63d3a2fa635d452ad14d85bc9",
@@ -271,7 +271,7 @@
     "chapters/tencent/document-product-1823-132344-4c238c9d40.md": "2378d5b38bf7082ca899e2367f6eea83fa7efb1e5df630370a481e3064050c69",
     "chapters/tencent/document-product-1823-132345-e7047c3682.md": "aadb41abe11a826eb17664db2d019935a62702b09b5e56393e973c5a799666be",
     "chapters/tencent/document-product-1823-132358-802ececbcc.md": "5d0c11e4dcb4198530f3cefd51098a39e8d5993e2a2fe51e37e7f1ae0652e21d",
-    "chapters/tencent/document-product-1823-132614-5115006d11.md": "e722170b35c2db228fa326814682c4d614cd18a21ac07eba2d36853eb9dd2fb8",
+    "chapters/tencent/document-product-1823-132614-5115006d11.md": "1d8e2791acce746d3a2123592ae3bbebb38337e3d4dd4388667209b59dabe377",
     "chapters/tencent/document-product-1823-132716-ef39f88e63.md": "59685245e47703057109590408673a68322902b35c92670f94077ebbae8f0f7f",
     "chapters/tencent/document-product-1823-132881-32a5545781.md": "3aab51d93879142d8a592c1b61c66aae0e6a95605100089cd26dba0101f6eb83",
     "chapters/tencent/document-product-1823-132882-ed00bd1891.md": "892946ff0e0c6321e731514c49dcd9153a21e9e07ca74fc5b0b720d6ebb81c32",
@@ -3074,7 +3074,7 @@
     "INDEX.md": "011c84eb48abc412c48f6363b0deb748451de09b8c0debfc607484b0ab274420"
   },
   "layout_version": 2,
-  "source_fingerprint": "efbe65a1d9ef5acbfe243ef7f28fb1d1b3a6c907b32d88095fc3e1d5a86fa54d",
+  "source_fingerprint": "f42c42c598ea65c106c67b4ac455c4e2e5660acf001754a766ff826d4595df55",
   "sources": {
     "volcengine": {
       "format": "official-pdf",
@@ -3092,7 +3092,7 @@
       "label": "可灵 API（中国区）",
       "region": "中国区；国际区调用前核对 kling.ai 的文档",
       "index_url": "https://klingai.com/document-api/llms.txt",
-      "checked_at": "2026-11-29T00:57:17.186320+00:00",
+      "checked_at": "2026-11-30T01:03:12.342149+00:00",
       "pages": 68
     },
     "minimax": {
@@ -3100,7 +3100,7 @@
       "label": "MiniMax API（中文）",
       "region": "中文文档；以各页面标注的国内/国际域名为准",
       "index_url": "https://platform.minimax.cn/docs/llms.txt",
-      "checked_at": "2026-11-29T00:57:27.988060+00:00",
+      "checked_at": "2026-11-30T01:03:22.554623+00:00",
       "pages": 75
     },
     "tencent": {
@@ -3108,7 +3108,7 @@
       "label": "腾讯云 TokenHub（中国站文档）",
       "region": "中国站中文文档；接入地域与接口域名以各页面说明为准",
       "index_url": "https://cloud.tencent.com/document/product/1823",
-      "checked_at": "2026-11-29T01:00:50.374234+00:00",
+      "checked_at": "2026-11-30T01:06:49.718899+00:00",
       "format": "official-document-api-to-markdown",
       "pages": 232
     }
